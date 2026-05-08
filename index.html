@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <!-- Configurações básicas da página -->
+  
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfólio — Verônica Barboza</title>
@@ -19,10 +19,10 @@
   <nav id="navbar">
     <div class="inner">
 
-      <!-- Logo clicável que volta ao topo -->
+      
       <a href="#" class="nav-logo">ve<span>rônica</span>.dev</a>
 
-      <!-- Links de navegação por âncora (Single Page) -->
+      
       <ul class="nav-links" id="nav-links">
         <li><a href="#sobre"    onclick="fecharMenu()">sobre mim</a></li>
         <li><a href="#formacao" onclick="fecharMenu()">formação</a></li>
@@ -30,15 +30,15 @@
         <li><a href="#contato"  onclick="fecharMenu()">contato</a></li>
       </ul>
 
-      <!-- Controles do lado direito: status, tema e menu mobile -->
+      
       <div class="nav-right">
-        <!-- Indicador de disponibilidade -->
+        
         <span class="nav-status"><span class="nav-dot"></span>disponível</span>
 
-        <!-- Botão de alternância claro/escuro (JavaScript modifica data-theme no <body>) -->
+        
         <button class="btn-tema" id="btnTema" onclick="alternarTema()" title="Alternar tema">🌙</button>
 
-        <!-- Botão hambúrguer — visível apenas em mobile -->
+        
         <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Abrir menu">
           <span></span><span></span><span></span>
         </button>
@@ -78,7 +78,7 @@
           <div class="hero-card">
             <div class="tape tape-tl"></div>
             <div class="tape tape-br"></div>
-            <!-- Foto da aluna recortada em círculo via CSS -->
+            
             <div class="avatar-ring">
               <img src="imagens/WhatsApp Image 2026-05-07 at 23.24.13.jpeg" alt="Foto de Verônica" class="avatar-photo">
             </div>
@@ -142,7 +142,7 @@
                 <span class="fi-val">Porto Alegre, Rio Grande do Sul</span>
               </div>
             </div>
-            <!-- Formação -->
+            
             <div class="fact-item">
               <span class="fi-icon">🎓</span>
               <div>
@@ -150,7 +150,7 @@
                 <span class="fi-val">Ciência da Computação — cursando (2º sem.)</span>
               </div>
             </div>
-            <!-- Experiência -->
+            
             <div class="fact-item">
               <span class="fi-icon">💼</span>
               <div>
@@ -186,7 +186,7 @@
 
       <div class="formacao-grid">
 
-        <!-- Bloco: Educação formal -->
+        
         <div class="form-bloco fade-up">
           <div class="form-bloco-header">
             <span class="form-bloco-icon">🎓</span>
@@ -204,7 +204,7 @@
           </div>
         </div>
 
-        <!-- Bloco: Cursos extracurriculares -->
+        
         <div class="form-bloco fade-up" style="transition-delay:0.1s">
           <div class="form-bloco-header">
             <span class="form-bloco-icon">📚</span>
@@ -232,7 +232,7 @@
           </div>
         </div>
 
-        <!-- Bloco: Idiomas -->
+        
         <div class="form-bloco fade-up" style="transition-delay:0.2s">
           <div class="form-bloco-header">
             <span class="form-bloco-icon">🌎</span>
@@ -252,7 +252,7 @@
 
       </div>
 
-      <!-- Subseção: Habilidades técnicas (skills) dentro de Formação -->
+      
       <div class="divider" style="margin-top:48px">habilidades técnicas</div>
       <div class="skills-grid">
         <div class="skill-card fade-up">
@@ -360,11 +360,7 @@
     </div>
   </section>
 
-  <!-- =============================================
-       SEÇÃO 4 — CONTATO (obrigatória)
-       Formulário com validação em JavaScript (campos obrigatórios,
-       formato de e-mail) e simulação de envio com modal de confirmação.
-  ============================================= -->
+  
   <section id="contato" class="contato-section">
     <div class="container">
       <div class="divider">contato</div>
@@ -396,7 +392,7 @@
           </div>
         </div>
 
-        <!-- Coluna direita: formulário de contato -->
+        
         <div class="fade-up" style="transition-delay:0.15s">
           <!--
             O formulário chama a função validarFormulario() via onsubmit.
@@ -428,9 +424,7 @@
     </div>
   </section>
 
-  <!-- =============================================
-       FOOTER
-  ============================================= -->
+  
   <footer>
     <div class="container footer-inner">
       <div class="f-logo">ve<span>rônica</span>.dev</div>
@@ -439,10 +433,7 @@
     </div>
   </footer>
 
-  <!-- =============================================
-       MODAL DE CONFIRMAÇÃO DE ENVIO
-       Exibido pelo JavaScript após envio válido do formulário.
-  ============================================= -->
+  
   <div class="modal-overlay" id="modalOverlay" onclick="fecharModal()">
     <div class="modal-box" onclick="event.stopPropagation()">
       <div class="modal-icon">✉️</div>
