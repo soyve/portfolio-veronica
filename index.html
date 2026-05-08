@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Configurações básicas da página -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio — Verônica Barboza</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Instrument+Sans:wght@400;500;600&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+ 
+  <nav id="navbar">
+    <div class="inner">
+
+      <!-- Logo clicável que volta ao topo -->
+      <a href="#" class="nav-logo">ve<span>rônica</span>.dev</a>
+
+      <!-- Links de navegação por âncora (Single Page) -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre"    onclick="fecharMenu()">sobre mim</a></li>
+        <li><a href="#formacao" onclick="fecharMenu()">formação</a></li>
+        <li><a href="#portfolio" onclick="fecharMenu()">portfólio</a></li>
+        <li><a href="#contato"  onclick="fecharMenu()">contato</a></li>
+      </ul>
+
+      <!-- Controles do lado direito: status, tema e menu mobile -->
+      <div class="nav-right">
+        <!-- Indicador de disponibilidade -->
+        <span class="nav-status"><span class="nav-dot"></span>disponível</span>
+
+        <!-- Botão de alternância claro/escuro (JavaScript modifica data-theme no <body>) -->
+        <button class="btn-tema" id="btnTema" onclick="alternarTema()" title="Alternar tema">🌙</button>
+
+        <!-- Botão hambúrguer — visível apenas em mobile -->
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+
+       
+        <div class="fade-up">
+          <div class="hero-eyebrow">portfólio</div>
+          <h1 class="hero-title">
+            olá, eu sou<br><em> A Verônica.</em>
+          </h1>
+          <p class="hero-sub">
+            Estudante de Ciência da Computação, estagiária, tatuadora iniciante —
+            transformando curiosidade em código desde o primeiro
+            <code class="inline-code">Hello, World!</code>
+          </p>
+          
+          <div class="hero-tags">
+            <span class="tag-pill filled">✦ disponível para projetos</span>
+            <span class="tag-pill">Python</span>
+            <span class="tag-pill">C</span>
+            <span class="tag-pill">IoT</span>
+            <span class="tag-pill">SQL</span>
+          </div>
+        </div>
+
+       
+        <div class="fade-up" style="transition-delay:0.2s">
+          <div class="hero-card">
+            <div class="tape tape-tl"></div>
+            <div class="tape tape-br"></div>
+            <!-- Foto da aluna recortada em círculo via CSS -->
+            <div class="avatar-ring">
+              <img src="imagens/WhatsApp Image 2026-05-07 at 23.24.13.jpeg" alt="Foto de Verônica" class="avatar-photo">
+            </div>
+            <div class="hero-card-name">Verônica</div>
+            <div class="hero-card-role">dev em formação</div>
+            <ul class="hero-card-list">
+              <li>Porto Alegre, RS</li>
+              <li>26 anos</li>
+              <li>estagiária de TI</li>
+              <li>ama coelhos &amp; robôs</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+ 
+  <section id="sobre">
+    <div class="container">
+      <div class="divider">sobre mim</div>
+      <div class="about-grid">
+
+        
+        <div class="fade-up">
+          <h2 class="section-title">quem é<br><em>ela?</em></h2>
+          <div class="about-text">
+            <p>
+              Sou de Porto Alegre e comecei na tecnologia por influência do meu irmão,
+              que vivia arrumando meu PC velho sempre que ele dava tela azul. Atualmente
+              estou no segundo semestre da faculdade e, além dela, já fiz diversos cursos
+              por fora em busca de inspiração, aprendizado e conexões na área.
+            </p>
+            <p>
+              Recentemente descobri um grande interesse por automação e por C, área que
+              estou começando a explorar mais a fundo. Meu primeiro contato com programação
+              foi com Python, linguagem que me deu uma base sólida sobre lógica e
+              desenvolvimento. Também tenho experiência com suporte de infraestrutura e
+              sistemas, o que me ajudou a desenvolver uma visão mais prática da tecnologia.
+            </p>
+            <p>
+              E, fugindo um pouco de TI: minha música favorita do momento é
+              <em>Pennies</em> da banda The Smashing Pumpkins. 🎵
+            </p>
+          </div>
+          
+          <blockquote class="pull-quote">
+            "Transformar curiosidade em criação é a melhor forma de aprender."
+          </blockquote>
+        </div>
+
+        
+        <div class="fade-up" style="transition-delay:0.15s">
+          <div class="fact-list">
+            <!-- Localização -->
+            <div class="fact-item">
+              <span class="fi-icon">📍</span>
+              <div>
+                <span class="fi-label">localização</span>
+                <span class="fi-val">Porto Alegre, Rio Grande do Sul</span>
+              </div>
+            </div>
+            <!-- Formação -->
+            <div class="fact-item">
+              <span class="fi-icon">🎓</span>
+              <div>
+                <span class="fi-label">formação</span>
+                <span class="fi-val">Ciência da Computação — cursando (2º sem.)</span>
+              </div>
+            </div>
+            <!-- Experiência -->
+            <div class="fact-item">
+              <span class="fi-icon">💼</span>
+              <div>
+                <span class="fi-label">experiência</span>
+                <span class="fi-val">Estágio em TI • Suporte • Projetos próprios</span>
+              </div>
+            </div>
+            <!-- Hobbies -->
+            <div class="fact-item">
+              <span class="fi-icon">🎮</span>
+              <div>
+                <span class="fi-label">hobbies</span>
+                <span class="fi-val">Minecraft, tatuagem, arte &amp; RPG</span>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="sticky-note">
+            young witch dev 🧙‍♀️✨<br>transformando código<br>em encantamentos!
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="formacao" class="formacao-section">
+    <div class="container">
+      <div class="divider">formação</div>
+      <h2 class="section-title">minha <em>jornada</em></h2>
+
+      <div class="formacao-grid">
+
+        <!-- Bloco: Educação formal -->
+        <div class="form-bloco fade-up">
+          <div class="form-bloco-header">
+            <span class="form-bloco-icon">🎓</span>
+            <h3 class="form-bloco-title">educação</h3>
+          </div>
+          <div class="form-item">
+            <div class="form-item-ano">2024 – atual</div>
+            <div class="form-item-nome">Ciência da Computação</div>
+            <div class="form-item-local">UNINTER — Centro Universitário Internacional</div>
+          </div>
+          <div class="form-item">
+            <div class="form-item-ano">concluído</div>
+            <div class="form-item-nome">Ensino Médio</div>
+            <div class="form-item-local">Porto Alegre, RS</div>
+          </div>
+        </div>
+
+        <!-- Bloco: Cursos extracurriculares -->
+        <div class="form-bloco fade-up" style="transition-delay:0.1s">
+          <div class="form-bloco-header">
+            <span class="form-bloco-icon">📚</span>
+            <h3 class="form-bloco-title">cursos</h3>
+          </div>
+          <div class="form-item">
+            <div class="form-item-ano">2025</div>
+            <div class="form-item-nome">Python</div>
+            <div class="form-item-local">IFRS Zona norte</div>
+          </div>
+          <div class="form-item">
+            <div class="form-item-ano">2024</div>
+            <div class="form-item-nome">Introdução a SQL e Banco de Dados</div>
+            <div class="form-item-local">Alura</div>
+          </div>
+          <div class="form-item">
+            <div class="form-item-ano">2024</div>
+            <div class="form-item-nome">Fundamentos de IoT</div>
+            <div class="form-item-local">Curso extracurricular</div>
+          </div>
+          <div class="form-item">
+            <div class="form-item-ano">De 2022 a 2025</div>
+            <div class="form-item-nome">Suporte de Infraestrutura e Sistemas</div>
+            <div class="form-item-local">Atualmente estagiária de Dados RCI 2026</div>
+          </div>
+        </div>
+
+        <!-- Bloco: Idiomas -->
+        <div class="form-bloco fade-up" style="transition-delay:0.2s">
+          <div class="form-bloco-header">
+            <span class="form-bloco-icon">🌎</span>
+            <h3 class="form-bloco-title">idiomas</h3>
+          </div>
+          <div class="form-item">
+            <div class="form-item-nome">Português</div>
+            <div class="form-item-local">Nativo</div>
+            <div class="sk-bar-track" style="margin-top:6px"><div class="sk-bar-fill" style="width:100%"></div></div>
+          </div>
+          <div class="form-item">
+            <div class="form-item-nome">Inglês</div>
+            <div class="form-item-local">Básico / Leitura técnica</div>
+            <div class="sk-bar-track" style="margin-top:6px"><div class="sk-bar-fill" style="width:40%"></div></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Subseção: Habilidades técnicas (skills) dentro de Formação -->
+      <div class="divider" style="margin-top:48px">habilidades técnicas</div>
+      <div class="skills-grid">
+        <div class="skill-card fade-up">
+          <div class="sk-icon">🐍</div>
+          <div class="sk-name">Python</div>
+          <div class="sk-bar-track"><div class="sk-bar-fill" style="width:72%"></div></div>
+          <div class="sk-level">intermediário</div>
+        </div>
+        <div class="skill-card fade-up" style="transition-delay:0.05s">
+          <div class="sk-icon">⚙️</div>
+          <div class="sk-name">Linguagem C</div>
+          <div class="sk-bar-track"><div class="sk-bar-fill" style="width:65%"></div></div>
+          <div class="sk-level">iniciante</div>
+        </div>
+        <div class="skill-card fade-up" style="transition-delay:0.1s">
+          <div class="sk-icon">📡</div>
+          <div class="sk-name">IoT</div>
+          <div class="sk-bar-track"><div class="sk-bar-fill" style="width:60%"></div></div>
+          <div class="sk-level">iniciante</div>
+        </div>
+        <div class="skill-card fade-up" style="transition-delay:0.15s">
+          <div class="sk-icon">🗄️</div>
+          <div class="sk-name">SQL</div>
+          <div class="sk-bar-track"><div class="sk-bar-fill" style="width:55%"></div></div>
+          <div class="sk-level">iniciante</div>
+        </div>
+        <div class="skill-card fade-up" style="transition-delay:0.2s">
+          <div class="sk-icon">🌐</div>
+          <div class="sk-name">HTML &amp; CSS</div>
+          <div class="sk-bar-track"><div class="sk-bar-fill" style="width:70%"></div></div>
+          <div class="sk-level">intermediário</div>
+        </div>
+        <div class="skill-card fade-up" style="transition-delay:0.25s">
+          <div class="sk-icon">🐙</div>
+          <div class="sk-name">Git &amp; GitHub</div>
+          <div class="sk-bar-track"><div class="sk-bar-fill" style="width:62%"></div></div>
+          <div class="sk-level">intermediário</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section id="portfolio">
+    <div class="container">
+      <div class="divider">portfólio</div>
+      <h2 class="section-title">projetos <em>selecionados</em></h2>
+      <div class="portfolio-grid">
+
+        <!-- Projeto 1: Mod Minecraft -->
+        <a href="https://github.com/soyve/soyve" target="_blank" class="proj-card fade-up">
+          <div class="proj-thumb" style="background:#f0fde8;">
+            🧙‍♀️
+            <div class="proj-overlay">ver no GitHub →</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-cat">Python • Game Dev</div>
+            <div class="proj-name">Mod Minecraft — Encantamentos</div>
+            <div class="proj-desc">Meu primeiro mod feito em Python, misturando código com magia no mundo do Minecraft.</div>
+            <div class="proj-tags">
+              <span class="proj-tag">Python</span>
+              <span class="proj-tag">Game Mod</span>
+              <span class="proj-tag">Criatividade</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Projeto 2: IoT -->
+        <a href="https://github.com/soyve" target="_blank" class="proj-card fade-up" style="transition-delay:0.1s">
+          <div class="proj-thumb" style="background:#fde8f0;">
+            📡
+            <div class="proj-overlay">ver no GitHub →</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-cat">IoT • Embarcados</div>
+            <div class="proj-name">Projeto IoT — Automação</div>
+            <div class="proj-desc">Explorando sensores e microcontroladores para conectar o mundo físico ao digital.</div>
+            <div class="proj-tags">
+              <span class="proj-tag">IoT</span>
+              <span class="proj-tag">C</span>
+              <span class="proj-tag">Hardware</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Projeto 3: SQL/Dados -->
+        <a href="https://github.com/soyve" target="_blank" class="proj-card fade-up" style="transition-delay:0.2s">
+          <div class="proj-thumb" style="background:#e8eafd;">
+            🗄️
+            <div class="proj-overlay">ver no GitHub →</div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-cat">Python • Dados</div>
+            <div class="proj-name">Estudo de Dados com SQL</div>
+            <div class="proj-desc">Aprendendo SQL e análise de dados, aplicando em projetos práticos.</div>
+            <div class="proj-tags">
+              <span class="proj-tag">SQL</span>
+              <span class="proj-tag">Python</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SEÇÃO 4 — CONTATO (obrigatória)
+       Formulário com validação em JavaScript (campos obrigatórios,
+       formato de e-mail) e simulação de envio com modal de confirmação.
+  ============================================= -->
+  <section id="contato" class="contato-section">
+    <div class="container">
+      <div class="divider">contato</div>
+      <div class="contact-inner">
+
+        <!-- Coluna esquerda: título e links diretos -->
+        <div class="fade-up">
+          <h2 class="contact-title">vamos<br>criar <em>algo</em><br>juntos?</h2>
+          <p class="contact-text">
+            Aberta a estágios, projetos colaborativos e conversas sobre tecnologia.
+            Me conta sua ideia! ✦
+          </p>
+          <div class="contact-links">
+            <a href="mailto:veronicaberbozacarvalho@gmail.com" class="contact-link">
+              <span class="cl-icon">✉️</span>
+              <span class="cl-label">veronicaberbozacarvalho@gmail.com</span>
+              <span class="cl-arr">→</span>
+            </a>
+            <a href="https://github.com/soyve" class="contact-link" target="_blank">
+              <span class="cl-icon">🐙</span>
+              <span class="cl-label">github.com/soyve</span>
+              <span class="cl-arr">→</span>
+            </a>
+            <a href="https://www.linkedin.com/in/veronica-barboza25/" class="contact-link" target="_blank">
+              <span class="cl-icon">💼</span>
+              <span class="cl-label">linkedin/veronica-barboza25</span>
+              <span class="cl-arr">→</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Coluna direita: formulário de contato -->
+        <div class="fade-up" style="transition-delay:0.15s">
+          <!--
+            O formulário chama a função validarFormulario() via onsubmit.
+            A função (em script.js) verifica campos vazios e formato de e-mail.
+            Se válido, exibe o modal de confirmação e limpa os campos.
+          -->
+          <form class="contact-form" id="formContato" onsubmit="return validarFormulario(event)">
+            <div class="field-group">
+              <label class="field-label" for="nome">seu nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Como posso te chamar?">
+              <!-- Mensagem de erro exibida pelo JS quando campo inválido -->
+              <span class="field-error" id="erro-nome"></span>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="email">seu email</label>
+              <input type="email" id="email" name="email" placeholder="ola@seuemail.com">
+              <span class="field-error" id="erro-email"></span>
+            </div>
+            <div class="field-group">
+              <label class="field-label" for="mensagem">sua mensagem</label>
+              <textarea id="mensagem" name="mensagem" placeholder="Conta um pouco sobre seu projeto..."></textarea>
+              <span class="field-error" id="erro-mensagem"></span>
+            </div>
+            <button type="submit" class="btn-send">enviar mensagem ✦</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="f-logo">ve<span>rônica</span>.dev</div>
+      <div>feito com ♥ em Porto Alegre</div>
+      <div>© 2025</div>
+    </div>
+  </footer>
+
+  <!-- =============================================
+       MODAL DE CONFIRMAÇÃO DE ENVIO
+       Exibido pelo JavaScript após envio válido do formulário.
+  ============================================= -->
+  <div class="modal-overlay" id="modalOverlay" onclick="fecharModal()">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <div class="modal-icon">✉️</div>
+      <h3 class="modal-title">Mensagem enviada!</h3>
+      <p class="modal-text">Obrigada pelo contato. Em breve responderei por e-mail. ✦</p>
+      <button class="btn-send" onclick="fecharModal()">fechar</button>
+    </div>
+  </div>
+
+  <!-- JavaScript principal (validação, tema, menu mobile, animações) -->
+  <script src="script.js"></script>
+
+</body>
+</html>
